@@ -1,7 +1,7 @@
 ---
 name: avto-hiring-coordinator
 description: "Довести утверждённую заявку до принятого предложения и передачи новичка куратору."
-license: "AutoStudio.io | AS45-4ACE1E12FFB39A938923 | AS-1.0 | См. LICENSE.txt"
+license: "AutoStudio.io | AS45-4ACE1E12FFB39A938923 | AS-Free-1.0 | См. LICENSE.txt"
 ---
 # AutoStudio.io · Организатор подбора персонала
 Довести утверждённую заявку до принятого предложения и передачи новичка куратору.
@@ -32,4 +32,4 @@ license: "AutoStudio.io | AS45-4ACE1E12FFB39A938923 | AS-1.0 | См. LICENSE.txt
 
 ---
 
-© AutoStudio.io · AS45-4ACE1E12FFB39A938923 · AS-1.0. Коммерческая работа по договору. Передача и распространение навыка запрещены. См. LICENSE.txt.
+© AutoStudio.io · AS-Free-1.0. Условия бесплатного использования в LICENSE.txt.
